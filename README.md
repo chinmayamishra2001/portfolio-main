@@ -3,7 +3,7 @@
 Personal portfolio for **Chinmaya Mishra**, Full-Stack Developer and RPA & AI Automation Engineer.
 Built with Next.js (App Router), TypeScript, Tailwind CSS v4, Three.js / React Three Fiber / Drei, Framer Motion, GSAP (ScrollTrigger, SplitText) and Lenis smooth scrolling.
 
-Live: <https://chinmayamishra2001.github.io/portfolio/>
+Live: <https://chinmayamishra2001.github.io/portfolio-main/>
 
 ## Features
 
@@ -108,7 +108,7 @@ $env:DEPLOY_TARGET = "server"; npm run dev
 
 ### GitHub Pages (current setup)
 
-`.github/workflows/static.yml` runs lint, typecheck, tests, the static build and the link check on every push to `main`, then deploys `out/`. The base path (`/portfolio`) is read from the Pages settings automatically.
+`.github/workflows/static.yml` runs lint, typecheck, tests, the static build and the link check on every push to `main`, then deploys `out/`. The base path (`/portfolio-main`) is read from the Pages settings automatically.
 
 1. Repository **Settings → Pages → Source: GitHub Actions**.
 2. Optional: **Settings → Variables → Actions**, add `CONTACT_ENDPOINT` with your Formspree URL.
@@ -117,7 +117,7 @@ $env:DEPLOY_TARGET = "server"; npm run dev
 To build the Pages version locally:
 
 ```powershell
-$env:NEXT_PUBLIC_BASE_PATH = "/portfolio"; npm run build; npm run check:links
+$env:NEXT_PUBLIC_BASE_PATH = "/portfolio-main"; npm run build; npm run check:links
 Remove-Item Env:NEXT_PUBLIC_BASE_PATH
 ```
 

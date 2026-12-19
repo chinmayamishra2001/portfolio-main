@@ -1,6 +1,6 @@
 export const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
-export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://chinmayamishra2001.github.io/portfolio").replace(
+export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://chinmayamishra2001.github.io/portfolio-main").replace(
   /\/$/,
   "",
 );
